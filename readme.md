@@ -21,9 +21,9 @@ status           → building something
 
 ### `> currently`
 
-**by RUN PLACE**
+**[by RUN PLACE](https://github.com/by-RUNPLACE)**
 
-Trabalhando na **by RUN PLACE**, criando projetos e ferramentas para a comunidade e explorando novas ideias no caminho.
+Trabalhando na **[by RUN PLACE](https://github.com/by-RUNPLACE)**, criando projetos e ferramentas para a comunidade e explorando novas ideias no caminho.
 
 ---
 
