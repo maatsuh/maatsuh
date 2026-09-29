@@ -1,14 +1,54 @@
+<div align="center">
 
-[![Banner](https://notreadme.onrender.com/r/maatsuh/test1/readme.svg)](https://notreadme.onrender.com/r/maatsuh/test1/readme.svg)
+# `maatsuh`
 
-# Habilidades
+**building things that probably didn't need to exist.**
 
-![Icons](https://skillicons.dev/icons?i=java,spring,maven,gradle,python,ts,mysql,mongo,postgresql,git,github,linux,docker,vscode,idea)
+</div>
 
+---
 
-# Jogo da croba 👍
+### `> whoami`
+
+```text
+maatsuh
+────────────────────────────────────
+developer        → software / web / systems
+currently        → by RUN PLACE
+interests        → open source, infrastructure, games
+status           → building something
+```
+
+### `> currently`
+
+**by RUN PLACE**
+
+Trabalhando na **by RUN PLACE**, criando projetos e ferramentas para a comunidade e explorando novas ideias no caminho.
+
+---
+
+### `> stack`
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,python,ts,mysql,mongodb,postgresql,git,github,linux,docker,vscode,idea" />
+
+</p>
+
+---
+
+### `> jogodacroba.exe`
+
+<p align="center">
 <img src="https://github.com/maatsuh/snake/raw/main/output/github-snake.gif" alt="GitHub Contribution Snake">
+</p>
 
-# Sei lá, cenários infinitos (Dê F5 para gerar um novo) (a cada 5 minutos)
+---
 
 <img src="https://worlds-qnkl.onrender.com/worldinfinite.gif?v=1790643675" width="800">
+
+<div align="center">
+
+`© maatsuh`
+
+</div>
