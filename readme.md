@@ -22,6 +22,7 @@ status           → building something
 ### `> currently`
 
 **[by RUN PLACE](https://github.com/by-RUNPLACE)**
+**[Laura](https://github.com/LauronaBot)**
 
 Trabalhando na **[by RUN PLACE](https://github.com/by-RUNPLACE)**, criando projetos e ferramentas para a comunidade e explorando novas ideias no caminho.
 
